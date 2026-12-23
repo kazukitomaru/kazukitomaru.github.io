@@ -186,6 +186,18 @@
             max-width: 200px;
         }
 
+        .research__figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .research__figure figcaption {
+            margin-top: var(--spacing-sm);
+            font-size: var(--font-size-sm);
+            color: var(--color-text-secondary);
+        }
+
         .publications__links {
             display: flex;
             gap: var(--spacing-md);
@@ -336,9 +348,14 @@
             <h3>CROCODILE-DWARF: Cosmological Zoom-in Hydrodynamic Simulations of Dwarf
                 Galaxies</h3>
             <p>I conduct cosmological zoom-in hydrodynamic simulations of dwarf galaxies using the <strong>GADGET4-OSAKA
-                    code</strong>. My work focuses on the <i>structural and kinematic diversity</i> of gas and stars
-                in dwarf galaxies, probing the <strong>galaxy&ndash;halo connection</strong> at the low-mass end.
+                    code</strong>. My work focuses on the structural and kinematic diversity of gas and stars in dwarf
+                galaxies, and how it relates to the assembly histories of their halos.
             </p>
+            <figure class="research__figure">
+                <img src="crocodile_dwarf_halo256_z0.png"
+                    alt="Simulated dwarf galaxy: dark matter, halo, and gas and stars at z = 0">
+                <figcaption>A dwarf galaxy (Halo256) in the CROCODILE-DWARF simulations</figcaption>
+            </figure>
 
             <h3>Collaborations</h3>
             <p><a href="https://sites.google.com/site/santacruzcomparisonproject/" target="_blank">The AGORA Project</a>
